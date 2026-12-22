@@ -19,7 +19,7 @@
 ### 从 GitHub 一键安装
 
 1. 安装脚本猫浏览器扩展，并确认扩展已启用。
-2. 点击 [安装脚本](https://raw.githubusercontent.com/fengmas/bilibili-enhanced-toolbox/ai/release-1.1/bilibili-enhanced-toolbox.user.js)。
+2. 点击 [安装脚本](https://github.com/fengmas/bilibili-enhanced-toolbox/raw/refs/heads/ai/release-1.1/bilibili-enhanced-toolbox.user.js)。
 3. 脚本猫会打开脚本安装页，确认脚本名称和版本为 `1.1` 后点击“安装”。
 4. 打开或刷新 [哔哩哔哩首页](https://www.bilibili.com/)。
 5. 页面右下角出现设置按钮，表示脚本已生效。
