@@ -1,6 +1,6 @@
 # 哔哩哔哩增强工具箱
 
-一个轻量的 B 站桌面端油猴脚本，用于清理推荐广告、后台预加载视频，并减少“最常访问”切换中的重复点击。
+一个轻量的 B 站桌面端用户脚本，用于清理推荐广告、后台预加载视频，并减少“最常访问”切换中的重复点击。
 
 当前版本：`1.1`
 
@@ -14,12 +14,26 @@
 
 ## 安装
 
-1. 安装 [Tampermonkey](https://www.tampermonkey.net/)。
-2. 在 Tampermonkey 中新建用户脚本。
-3. 使用仓库中的 `bilibili-enhanced-toolbox.user.js`。
-4. 打开或刷新 `https://www.bilibili.com/`。
+本项目使用 [脚本猫 ScriptCat](https://scriptcat.org/) 管理用户脚本。
 
-脚本需要 `GM_addStyle`、`GM_getValue` 和 `GM_setValue` 权限，用于注入样式和保存设置。
+### 从 GitHub 一键安装
+
+1. 安装脚本猫浏览器扩展，并确认扩展已启用。
+2. 点击 [安装脚本](https://raw.githubusercontent.com/fengmas/bilibili-enhanced-toolbox/ai/release-1.1/bilibili-enhanced-toolbox.user.js)。
+3. 脚本猫会打开脚本安装页，确认脚本名称和版本为 `1.1` 后点击“安装”。
+4. 打开或刷新 [哔哩哔哩首页](https://www.bilibili.com/)。
+5. 页面右下角出现设置按钮，表示脚本已生效。
+
+如果第 2 步只显示了脚本源码，请复制浏览器地址栏中的 GitHub Raw 链接，在脚本猫的“脚本列表”中选择“添加脚本”，粘贴链接后导入。
+
+### 手动导入
+
+1. 下载仓库中的 [`bilibili-enhanced-toolbox.user.js`](https://github.com/fengmas/bilibili-enhanced-toolbox/blob/ai/release-1.1/bilibili-enhanced-toolbox.user.js)。
+2. 打开脚本猫，进入“脚本列表”，点击“添加脚本”。
+3. 将脚本内容粘贴到编辑器并保存，或用脚本猫的“导入”功能选择下载的 `.user.js` 文件。
+4. 打开或刷新 [哔哩哔哩首页](https://www.bilibili.com/)。
+
+脚本需要 `GM_addStyle`、`GM_getValue` 和 `GM_setValue` 权限，用于注入样式和保存设置。脚本猫支持这些权限，安装时请允许对应访问。
 
 ## 设置
 
@@ -34,7 +48,7 @@
 | 触发距离 | `2` 屏 | 距离列表底部多少屏时触发 |
 | 加载间隔 | `1.5` 秒 | 两次后台加载之间的等待时间 |
 
-设置保存在 Tampermonkey 的脚本存储中，不会上传到网络。
+设置保存在脚本猫的脚本存储中，不会上传到网络。
 
 ## 预加载行为
 
@@ -42,7 +56,7 @@
 
 ## 兼容性
 
-- 适用于桌面版 Chrome、Edge 和 Tampermonkey。
+- 适用于桌面版 Chrome、Edge 和脚本猫 ScriptCat。
 - 主要适配 `https://www.bilibili.com/` 首页及关注列表页面。
 - B 站页面结构更新后，相关 DOM 选择器可能需要调整。
 
